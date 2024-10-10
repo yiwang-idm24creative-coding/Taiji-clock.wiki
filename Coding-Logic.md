@@ -100,7 +100,7 @@
 
 **13.Pitch-Hour Mapping**
 * Set the pitch based on the current hour
-* pitchMap 映射了24个小时数到特定频率，根据音高的变化调节播放速度，使用 440Hz（A4音）作为参考标准
+* pitchMap:mapped 24 hours to a specific frequency, adjusting the playback speed according to changes in pitch, using 440Hz (A4 tone) as a reference standard
 
 **14.Playback Speed-Second Mapping**
 * Map the current second to the range of 0.5 to 1.5 to adjust the playback speed, ensuring dynamic speed change as the seconds pass
@@ -114,6 +114,6 @@
 > Note playback time is 0.8 seconds
 > Make the oscillator volume gradually fade out rather than stopping abruptly
 
-**16.Stop Note Function Setup:*
+**16.Stop Note Function Setup:**
 * Stop the currently playing note and clear the oscillator
 
